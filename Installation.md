@@ -19,7 +19,7 @@ If the release includes a Linux archive:
 Nagi requires WebKitGTK 4.1. On Ubuntu 24.04, install it with:
 
 ```sh
-sudo apt install libwebkit2gtk-4.1-0
+sudo apt install libwebkit2gtk-4.1-0```
 
 The Linux archive is for x86_64 computers.
 
