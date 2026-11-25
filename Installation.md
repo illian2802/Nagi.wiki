@@ -30,4 +30,3 @@ A macOS build is not available for public download yet. Check the Releases page 
 ## Need help?
 
 See [[Troubleshooting]] for common installation problems.
-```
